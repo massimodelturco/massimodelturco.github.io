@@ -1,534 +1,83 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Principio dell’Eleganza Evolutiva – Massimo Del Turco</title>
-  <meta name="description" content="Il Principio dell’Eleganza Evolutiva propone un modello fisico-concettuale per descrivere come energia, informazione e stabilità si intrecciano nell’evoluzione dei sistemi complessi, dalle stelle alle civiltà tecnologiche." />
-  <meta name="theme-color" content="#050810" />
-
-  <!-- Canonical + alternate languages -->
-  <link rel="canonical" href="https://www.massimodelturco.com/" />
-  <link rel="alternate" hreflang="it" href="https://www.massimodelturco.com/" />
-  <link rel="alternate" hreflang="en" href="https://www.massimodelturco.com/index-en.html" />
-
-  <!-- Icons -->
-  <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="any">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Massimo Del Turco · ricerca indipendente su mercati e sistemi complessi</title>
+  <meta name="description" content="Massimo Del Turco, statistico ed ex trader: ricerche indipendenti sui cicli di mercato e sui sistemi complessi, pubblicate su Zenodo con DOI.">
+  <meta name="author" content="Massimo Del Turco">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="canonical" href="https://massimodelturco.com/">
+  <link rel="alternate" hreflang="it" href="https://massimodelturco.com/">
+  <link rel="alternate" hreflang="en" href="https://massimodelturco.com/index-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://massimodelturco.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
-  <link rel="icon" href="/favicon-64.png" type="image/png" sizes="64x64">
-  <link rel="icon" href="/favicon-128.png" type="image/png" sizes="128x128">
-  <link rel="icon" href="/favicon-256.png" type="image/png" sizes="256x256">
-  <link rel="icon" href="/favicon-512.png" type="image/png" sizes="512x512">
   <link rel="apple-touch-icon" href="/favicon-256.png">
-
-  <!-- Social preview -->
-  <meta property="og:title" content="Principio dell’Eleganza Evolutiva – Massimo del Turco" />
-  <meta property="og:description" content="Un modello per leggere la relazione tra energia dissipata, informazione organizzata e stabilità nei sistemi complessi." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.massimodelturco.com/" />
-  <meta property="og:image" content="https://massimodelturco.com/hero-eleganza.png" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Principio dell’Eleganza Evolutiva – Massimo del Turco" />
-  <meta name="twitter:description" content="Un modello per leggere la relazione tra energia dissipata, informazione organizzata e stabilità nei sistemi complessi." />
-  <meta name="twitter:image" content="https://massimodelturco.com/hero-eleganza.png" />
-
-
-  <style>
-    :root {
-      --bg: #050810;
-      --bg-alt: #0f1522;
-      --card-bg: #0c111d;
-      --text: #f5f7ff;
-      --muted: #a5afc7;
-      --accent: #3ea6ff;
-      --accent-soft: rgba(62, 166, 255, 0.12);
-      --border: #262e45;
-      --danger: #ff6b6b;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: radial-gradient(circle at top, #141b33 0, #050810 55%);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    .page {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 32px 20px 64px;
-    }
-
-    header {
-      padding: 24px 0 32px;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-      margin-bottom: 24px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(12,17,29,0.9);
-      border: 1px solid rgba(255,255,255,0.07);
-      color: var(--muted);
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      margin-bottom: 16px;
-    }
-
-    .badge-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 10px rgba(62,166,255,0.7);
-    }
-
-    h1 {
-      font-size: clamp(32px, 4vw, 40px);
-      margin: 0 0 6px;
-    }
-
-    .subtitle {
-      margin: 0;
-      font-size: 15px;
-      color: var(--muted);
-    }
-
-    .subtitle span { color: var(--accent); font-weight: 500; }
-
-    .hero-image-wrapper {
-      margin-top: 26px;
-      border-radius: 18px;
-      overflow: hidden;
-      border: 1px solid rgba(255,255,255,0.08);
-      background:
-        radial-gradient(circle at top left, rgba(62,166,255,0.18), transparent 70%),
-        radial-gradient(circle at bottom right, rgba(111,76,255,0.18), transparent 70%),
-        #050814;
-    }
-
-    .hero-image-wrapper img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: 320px;
-      object-fit: cover;
-    }
-
-    .hero-grid {
-      margin-top: 28px;
-      display: grid;
-      grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.4fr);
-      gap: 24px;
-      align-items: stretch;
-    }
-
-    .hero-text { font-size: 15px; color: var(--muted); }
-
-    .hero-card {
-      background:
-        radial-gradient(circle at top left, rgba(62,166,255,0.18), transparent 70%),
-        radial-gradient(circle at bottom right, rgba(111,76,255,0.18), transparent 70%),
-        var(--card-bg);
-      border-radius: 18px;
-      padding: 16px 18px;
-      border: 1px solid rgba(255,255,255,0.08);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-card h2 { margin: 0 0 8px; font-size: 17px; }
-
-    .hero-card p {
-      margin: 0 0 14px;
-      font-size: 14px;
-      color: #d0d6eb;
-    }
-
-    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; }
-
-    .pill {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.13em;
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.12);
-      background: rgba(5,8,16,0.7);
-      color: var(--muted);
-    }
-
-    .pill strong { color: var(--accent); }
-
-    .sections {
-      margin-top: 32px;
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-
-    section {
-      background: rgba(7,10,20,0.94);
-      border-radius: 18px;
-      padding: 20px 18px;
-      border: 1px solid rgba(255,255,255,0.04);
-    }
-
-    section h2 { font-size: 18px; margin: 0 0 8px; }
-    section h3 { font-size: 15px; margin: 16px 0 6px; }
-
-    p { font-size: 14px; margin: 0 0 10px; color: var(--muted); }
-
-    ul { padding-left: 18px; margin: 4px 0 12px; }
-
-    li { font-size: 14px; color: var(--muted); margin-bottom: 4px; }
-
-    .btn-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 12px;
-    }
-
-    .btn-primary {
-      border-radius: 999px;
-      padding: 9px 18px;
-      font-size: 14px;
-      font-weight: 500;
-      border: 1px solid rgba(62,166,255,0.9);
-      background: linear-gradient(135deg, rgba(62,166,255,0.18), rgba(62,166,255,0.04));
-      color: var(--text);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      cursor: pointer;
-    }
-
-    .btn-primary span.icon { font-size: 16px; }
-
-    .btn-secondary {
-      border-radius: 999px;
-      padding: 8px 16px;
-      font-size: 13px;
-      border: 1px solid rgba(255,255,255,0.18);
-      background: rgba(7,10,20,0.9);
-      color: var(--muted);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .tagline {
-      font-size: 15px;
-      font-weight: 500;
-      color: #e1e6ff;
-      border-left: 3px solid var(--accent);
-      padding-left: 10px;
-      margin-top: 6px;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.3fr);
-      gap: 20px;
-    }
-
-    .meta-list { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; }
-
-    .meta-item { font-size: 13px; color: var(--muted); }
-
-    .meta-item span { color: var(--accent); font-weight: 500; }
-
-    .kicker {
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-
-    .quote {
-      font-size: 14px;
-      font-style: italic;
-      color: #d5dbf5;
-      border-left: 3px solid rgba(255,255,255,0.16);
-      padding-left: 10px;
-      margin-top: 8px;
-    }
-
-    .contact-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
-
-    .chip {
-      font-size: 13px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(12,17,29,0.9);
-      border: 1px solid rgba(255,255,255,0.10);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: var(--muted);
-    }
-
-    .chip span { font-size: 15px; }
-
-    .chip a { color: var(--muted); text-decoration: none; }
-    .chip a:hover { text-decoration: underline; color: #d5dbf5; }
-
-    .emphasis {
-      font-size: 14px;
-      color: #e1e6ff;
-      border-left: 3px solid rgba(255,255,255,0.16);
-      padding-left: 10px;
-      margin-top: 8px;
-      margin-bottom: 10px;
-    }
-
-    footer {
-      margin-top: 28px;
-      padding-top: 16px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-      font-size: 12px;
-      color: var(--muted);
-      text-align: left;
-    }
-
-    @media (max-width: 780px) {
-      .hero-grid { grid-template-columns: minmax(0, 1fr); }
-      .grid-2 { grid-template-columns: minmax(0, 1fr); }
-      .page { padding: 22px 16px 40px; }
-    }
-  </style>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Massimo Del Turco · ricerca indipendente su mercati e sistemi complessi">
+  <meta property="og:description" content="Massimo Del Turco, statistico ed ex trader: ricerche indipendenti sui cicli di mercato e sui sistemi complessi, pubblicate su Zenodo con DOI.">
+  <meta property="og:url" content="https://massimodelturco.com/">
+  <meta property="og:image" content="https://massimodelturco.com/og-image.png">
+  <meta property="og:locale" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Massimo Del Turco", "url": "https://massimodelturco.com/", "email": "mailto:massimodelturco@gmail.com", "sameAs": ["https://www.linkedin.com/in/massimo-del-turco/", "https://x.com/massimodelturco"]}</script>
 </head>
-
 <body>
-  <div class="page">
-    <header>
-      <div class="badge">
-        <span class="badge-dot"></span>
-        <span>Ricerca indipendente • 2026</span>
-      </div>
-
-      <!-- Language switch (minimal, no CSS dependency) -->
-      <div style="margin-top: 6px; font-size: 12px; color: var(--muted);">
-        IT | <a href="index-en.html">EN</a>
-      </div>
-
-      <h1>Principio dell’Eleganza Evolutiva</h1>
-      <p class="subtitle">
-        Un modello per leggere la relazione tra <span>energia dissipata</span>, <span>informazione organizzata</span> e <span>stabilità</span> nei sistemi complessi.
-      </p>
-
-      <div class="hero-image-wrapper">
-        <img src="hero-eleganza.png" alt="Rappresentazione astratta del Principio dell’Eleganza Evolutiva">
-      </div>
-
-      <div class="hero-grid">
-        <div class="hero-text">
-          <p>
-            Il Principio dell’Eleganza Evolutiva propone un quadro fisico-concettuale per discutere perché alcune strutture resistono nel tempo mentre altre collassano. L’idea di fondo è che, in un universo vincolato da entropia, i sistemi complessi che riescono a mantenere più informazione organizzata con dissipazione energetica relativamente ridotta tendono a durare di più.
-          </p>
-          <p>
-            Il modello introduce tre strumenti operativi, la <strong>Curva dell’Eleganza</strong>, il <strong>Rapporto di Eleganza (RE)</strong> e la <strong>Velocità evolutiva</strong>, utili per descrivere come i sistemi complessi gestiscono informazione e dissipazione. Questi strumenti possono essere applicati a domini diversi: stelle, biosfere, reti neurali, architetture di IA e civiltà tecnologiche.
-          </p>
-        </div>
-
-        <div class="hero-card">
-          <h2>Documento di riferimento</h2>
-          <p>
-            La versione aggiornata del Principio è un saggio breve pubblicato su Zenodo nel dicembre 2026: dominio di validità, grandezze definite, tre ipotesi verificabili con i dati che le smentirebbero, il confronto con i lavori precedenti e un’applicazione al “silenzio cosmico” (Paradosso di Fermi). Preprint in italiano e inglese, non sottoposto a revisione paritaria.
-          </p>
-
-          <div class="btn-row">
-            <a class="btn-primary" href="https://doi.org/10.5281/zenodo.24724327" target="_blank" rel="noopener noreferrer">
-              <span class="icon">📄</span>
-              <span>Leggi il saggio su Zenodo (DOI)</span>
-            </a>
-            <a class="btn-secondary" href="#contatti">
-              <span>✉️</span>
-              <span>Richiedi confronto scientifico</span>
-            </a>
-          </div>
-
-          <div style="margin-top: 12px;">
-            <div class="pill-row">
-              <div class="pill"><strong>Sistemi complessi</strong></div>
-              <div class="pill">Energia &amp; informazione</div>
-              <div class="pill">Stabilità a lungo termine</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <main class="sections">
-      <section id="abstract">
-        <div class="kicker">Abstract esteso</div>
-        <h2>Che cos’è il Principio dell’Eleganza Evolutiva</h2>
-        <p>
-          La formulazione del Principio nasce da una domanda semplice: come confrontare, con lo stesso linguaggio, la stabilità di una stella longeva, di una rete ecologica, di un cervello, di un sistema di IA o di una civiltà tecnologica?
-        </p>
-        <p>
-          Su molte scale fisiche osserviamo un tratto ricorrente: le configurazioni che richiedono meno dispendio tendono a durare più delle altre. In un universo vincolato da entropia e risorse finite, risultano più longevi i sistemi che riescono a ridurre la dissipazione e a mantenere informazione organizzata in modo stabile.
-        </p>
-
-        <h3>Enunciato operativo</h3>
-        <p>
-          Consideriamo un sistema complesso aperto che scambia energia e informazione con l’ambiente. Rappresentiamo le sue configurazioni in uno spazio in cui a ogni stato è associato un rapporto tra:
-        </p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="/favicon-64.png" alt="" width="28" height="28">Massimo Del Turco</a>
+      <nav aria-label="Sezioni">
         <ul>
-          <li>informazione organizzata trattenuta dal sistema;</li>
-          <li>dissipazione energetica irreversibile necessaria a mantenerla.</li>
+          <li><a href="mercati.html">Mercati e cicli</a></li>
+          <li><a href="sistemi-complessi.html">Sistemi complessi</a></li>
+          <li><a href="profilo.html">Profilo</a></li>
+          <li class="lang"><a href="index-en.html" hreflang="en" lang="en" title="English">EN</a></li>
         </ul>
-        <p>In questo quadro:</p>
-        <ul>
-          <li>
-            gli stati che rendono questo rapporto più favorevole, a parità di funzione svolta, tendono a collocarsi nelle regioni stabili associate alla Curva dell’Eleganza e mostrano una probabilità maggiore di persistere su scale temporali lunghe;
-          </li>
-          <li>
-            gli stati che mantengono un rapporto sfavorevole — cioè richiedono dissipazione elevata o crescente per sostenere la propria struttura informativa — tendono a occupare regioni instabili, con maggiore probabilità di collasso, semplificazione o convergenza verso configurazioni meno complesse.
-          </li>
-        </ul>
-
-        <p class="emphasis">
-          <strong>Il Principio dell’Eleganza Evolutiva afferma che, in un universo soggetto a vincoli entropici, la dinamica dei sistemi complessi tende a favorire nel lungo periodo le configurazioni capaci di sostenere informazione organizzata con un costo energetico via via più ridotto rispetto alla complessità mantenuta.</strong>
-        </p>
-
-        <p class="tagline">
-          Non offre una profezia sul futuro dell’umanità. Propone un criterio operativo per capire perché alcune strutture durano e altre no.
-        </p>
-      </section>
-
-      <section id="strumenti">
-        <div class="grid-2">
-          <div>
-            <div class="kicker">Strumenti concettuali</div>
-            <h2>Curva dell’Eleganza, Rapporto di Eleganza, Velocità evolutiva</h2>
-
-            <h3>Curva dell’Eleganza</h3>
-            <p>
-              La Curva dell’Eleganza rappresenta, nel piano “informazione organizzata” (asse orizzontale) – “energia dissipata” (asse verticale), le configurazioni possibili di un sistema complesso. A sinistra si trovano strutture semplici, con poca informazione, bassa dissipazione e stabilità limitata; verso la regione centrale crescono insieme informazione e costo energetico fino al massimo carico sostenibile, oltre il quale il sistema deve trasformarsi o collassa. Nella parte discendente compaiono le configurazioni più efficienti, in cui informazione elevata è sostenuta con una dissipazione via via più contenuta.
-            </p>
-
-            <h3>Rapporto di Eleganza (RE)</h3>
-            <p>
-              Indica quanta informazione viene mantenuta per unità di dissipazione. Valori alti corrispondono a maggiore efficienza e stabilità; valori bassi segnalano spreco, vulnerabilità o rumore.
-            </p>
-
-            <h3>Velocità evolutiva</h3>
-            <p>
-              È la variazione del Rapporto di Eleganza nel tempo. Valori positivi indicano che il sistema aumenta l’informazione utile per joule dissipato (miglioramento), valori prossimi allo zero indicano un plateau, valori negativi segnalano degrado dell’efficienza energetico–informativa.
-            </p>
-          </div>
-
-          <div>
-            <div class="kicker">Ambiti di applicazione</div>
-            <h2>Dove può essere utile il modello</h2>
-            <p>Il Principio trova applicazione in tre domini principali:</p>
-            <ul>
-              <li><strong>Cosmologia e astrofisica</strong>: analisi di strutture longeve (stelle a bassa massa, sistemi planetari stabili, eventuali civiltà tecnologiche poco vistose).</li>
-              <li><strong>Biologia e sistemi viventi</strong>: lettura dell’evoluzione come tendenza verso configurazioni con efficienza informazionale più alta (RE crescente), entro vincoli metabolici rigidi.</li>
-              <li><strong>Intelligenza artificiale e reti cognitive</strong>: confronto tra architetture in termini di costo energetico per unità di informazione utile e stabilità delle prestazioni nel tempo.</li>
-            </ul>
-            <p>
-              In tutti questi casi il Principio non sostituisce le teorie di dominio. Serve a formulare domande comparabili su energia, informazione e stabilità a lungo termine.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="predizioni">
-        <div class="kicker">Falsificabilità</div>
-        <h2>Tre predizioni da mettere alla prova</h2>
-        <p>
-          Per evitare che il modello resti nel vago, servono predizioni che possano essere smentite dai dati. Quelle qui sotto sono la prima formulazione, qualitativa; il saggio le sostituisce con tre ipotesi verificabili (biologica, tecnologica, cosmologica), ciascuna con il dato che la smentirebbe.
-        </p>
-        <ul>
-          <li><strong>Convergenza verso firme energetiche meno vistose</strong>: i sistemi complessi longevi tendono a ridurre la dissipazione esterna superflua e diventano più difficili da distinguere dal fondo.</li>
-          <li><strong>Legame tra stabilità e uso efficiente dell’informazione</strong>: reti ecologiche, sistemi economici, architetture di IA che durano mostrano capacità superiore di filtrare il rumore e conservare informazione rilevante.</li>
-          <li><strong>Finestra stretta per elevata complessità e lunga durata</strong>: esiste un intervallo limitato in cui un sistema può sostenere complessità elevata mantenendo dissipazione compatibile con la stabilità; fuori da questa finestra aumentano le probabilità di collasso o di riorganizzazioni drastiche.</li>
-        </ul>
-        <p class="quote">
-          Se in futuro venissero osservate strutture estremamente potenti e durature prive di qualunque forma riconoscibile di ottimizzazione energetica, l’impianto del Principio risulterebbe fortemente indebolito.
-        </p>
-      </section>
-
-      <section id="silenzio-cosmico">
-        <div class="kicker">Banco di prova</div>
-        <h2>Il Grande Silenzio come test concettuale</h2>
-        <p>
-          Il cosiddetto Paradosso di Fermi viene spesso raccontato con ipotesi psicologiche o sociologiche sulle civiltà aliene. Il Principio offre un punto di vista diverso: il silenzio apparente della galassia può riflettere una selezione a favore di configurazioni energeticamente precise, poco vistose, difficili da distinguere dal rumore di fondo.
-        </p>
-        <p>
-          Nel saggio il Grande Silenzio viene usato come banco di prova del modello, a una condizione dichiarata (che le civiltà longeve smettano di far crescere i consumi totali): se le civiltà longeve convergono verso stati ad alta efficienza e bassa dissipazione esterna, l’assenza di segnali macroscopici diventa un dato compatibile con la dinamica energetica dei sistemi complessi.
-        </p>
-      </section>
-
-      <section id="autore">
-        <div class="grid-2">
-          <div>
-            <div class="kicker">Autore</div>
-            <h2>Massimo Del Turco</h2>
-            <p>
-              Laureato in Scienze Statistiche ed Economiche, lavora da anni nell’analisi quantitativa dei sistemi complessi e nella modellizzazione dinamica: mercati finanziari, reti informative, processi evolutivi.
-            </p>
-            <p>
-              Il lavoro sul Principio dell’Eleganza Evolutiva nasce dall’integrazione tra teoria dell’informazione, dinamiche energetiche e osservazione comparata di strutture longeve in domini diversi: cosmologia, biologia, reti cognitive artificiali e naturali.
-            </p>
-            <div class="meta-list">
-              <div class="meta-item"><span>Interessi:</span> sistemi complessi, stabilità strutturale, efficienza energetica, IA</div>
-              <div class="meta-item"><span>Focal point:</span> criteri operativi per distinguere configurazioni effimere da configurazioni robuste</div>
-            </div>
-          </div>
-
-          <div id="contatti">
-            <div class="kicker">Contatti</div>
-            <h2>Dialogo e revisioni</h2>
-            <p>
-              L’obiettivo di questa ricerca è stimolare confronto serio su energia, informazione e stabilità nei sistemi complessi. Ogni critica argomentata su impostazione, linguaggio o applicazioni è benvenuta.
-            </p>
-
-            <div class="contact-row">
-              <div class="chip">
-                <span>📧</span>
-                <a href="mailto:massimodelturco@gmail.com">massimodelturco@gmail.com</a>
-              </div>
-              <div class="chip">
-                <span>🔗</span>
-                <a href="https://www.linkedin.com/in/massimo-del-turco/" target="_blank" rel="noopener noreferrer">LinkedIn: Massimo Del Turco</a>
-              </div>
-              <div class="chip">
-                <span>𝕏</span>
-                <a href="https://x.com/massimodelturco" target="_blank" rel="noopener noreferrer">@massimodelturco</a>
-              </div>
-            </div>
-
-            <p style="margin-top: 12px; font-size: 13px;">
-              Per richieste di confronto scientifico, inviti a seminari o suggerimenti bibliografici: specificare nell’oggetto <strong>“Eleganza Evolutiva – Revisione”</strong>.
-            </p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      Principio dell’Eleganza Evolutiva · saggio su Zenodo, DOI <a href="https://doi.org/10.5281/zenodo.24724327">10.5281/zenodo.24724327</a> · 2026<br />
-      Questo sito utilizza esclusivamente contenuti statici, senza tracciamento né raccolta di dati personali.
-    </footer>
-  </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <p class="kicker">Ricerca indipendente</p>
+      <h1>Massimo Del Turco</h1>
+      <p class="lead">Statistico di formazione, vent'anni da trader sui mercati azionari e dei futures. Scrivo ricerche indipendenti sui cicli di mercato e sui sistemi complessi.</p>
+      <p>Ogni lavoro parte da un'ipotesi dichiarata, la confronta con dati pubblici e dice che cosa la smentirebbe e dove si ferma. I testi sono pubblicati su Zenodo con un DOI, in italiano e in inglese, e sono liberamente consultabili.</p>
+      <div class="entry-links">
+        <a href="mercati.html"><strong>Mercati e cicli</strong><span>Cicli economici, valutazioni e rischio, alla prova dei dati.</span></a>
+        <a href="sistemi-complessi.html"><strong>Sistemi complessi</strong><span>Il Principio dell'Eleganza Evolutiva: energia, informazione e durata.</span></a>
+      </div>
+      <h2>Lavori pubblicati</h2>
+      <div class="cards">
+        <article class="card">
+          <h3><a href="sistemi-complessi.html">Il Principio dell'Eleganza Evolutiva</a></h3>
+          <p class="meta">Preprint · 1 dicembre 2026 · italiano e inglese</p>
+          <p>Un'ipotesi su quali sistemi complessi tendano a durare: a parità di funzione, quelli che mantengono l'informazione necessaria a restare in vita con un costo energetico minore. Tre ipotesi verificabili, ciascuna con i dati che la smentirebbero.</p>
+          <a class="doi" href="https://doi.org/10.5281/zenodo.24724327">doi:10.5281/zenodo.24724327</a>
+        </article>
+        <article class="card">
+          <h3><a href="mercati.html#canarino">Il canarino nella miniera dell'IA</a></h3>
+          <p class="meta">Rapporto · 1 dicembre 2026 · italiano e inglese</p>
+          <p>Come si finanzia la filiera dell'intelligenza artificiale e dove comparirebbero per primi i segnali di tensione, con tre controlli settimanali.</p>
+          <a class="doi" href="https://doi.org/10.5281/zenodo.24712043">doi:10.5281/zenodo.24712043</a>
+        </article>
+        <article class="card">
+          <h3><a href="mercati.html#cicli">Cicli alla prova dei dati</a></h3>
+          <p class="meta">Rapporto · 30 novembre 2026 · italiano e inglese</p>
+          <p>Le teorie dei cicli economici confrontate con i dati di borsa dal 1871: nessun ciclo regge come calendario, reggono i regimi secolari delle valutazioni.</p>
+          <a class="doi" href="https://doi.org/10.5281/zenodo.24683046">doi:10.5281/zenodo.24683046</a>
+        </article>
+      </div>
+      <h2>Contatti</h2>
+      <p>Critiche, segnalazioni di errori e proposte di confronto sono benvenute: <a href="mailto:massimodelturco@gmail.com">massimodelturco@gmail.com</a>, oppure su <a href="https://www.linkedin.com/in/massimo-del-turco/" rel="noopener">LinkedIn</a>.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Massimo Del Turco · <a href="mailto:massimodelturco@gmail.com">massimodelturco@gmail.com</a> · <a href="https://www.linkedin.com/in/massimo-del-turco/" rel="noopener">LinkedIn</a></p>
+      <p>Le ricerche sono pubblicate su Zenodo con licenza CC BY 4.0. Sito statico: nessun cookie, nessun tracciamento.</p>
+    </div>
+  </footer>
 </body>
 </html>
-
