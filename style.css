@@ -203,3 +203,34 @@ svg.chart .zero { stroke: #b9b5ab; stroke-width: 1.2; }
 .abilities p { margin: 0; font-size: 15.5px; color: var(--ink-2); }
 .cta { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 20px 22px; margin-top: 18px; }
 .cta p:last-child { margin-bottom: 0; }
+
+/* Revisione 3: fascia con sfondo */
+body { border-top: 0; }
+.masthead { position: relative; color: #e8eef7; background: #030b26 url("/hero.jpg") center 62% / cover no-repeat; }
+.masthead::before { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(3, 9, 32, 0.92) 0%, rgba(3, 9, 32, 0.72) 48%, rgba(3, 9, 32, 0.35) 100%); }
+.masthead > * { position: relative; }
+.masthead .site-header { background: transparent; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.masthead .brand, .masthead .brand:hover { color: #ffffff; }
+.masthead .brand img { background: #ffffff; border-radius: 50%; }
+.masthead nav a { color: rgba(232, 238, 247, 0.78); }
+.masthead nav a:hover { color: #ffffff; border-bottom-color: rgba(255, 255, 255, 0.35); }
+.masthead nav a[aria-current="page"] { color: #ffffff; border-bottom-color: #7fb2ff; }
+.masthead nav .lang a { color: rgba(232, 238, 247, 0.6); }
+.band { padding: 42px 0 46px; }
+.masthead.home .band { padding: 58px 0 66px; }
+.band h1 { color: #ffffff; margin-bottom: 12px; }
+.band .kicker { color: #8fb3e0; }
+.band .lead { color: #cbd7e8; margin-bottom: 0; }
+.band .hero p { color: #b9c7db; }
+.band .hero .lead { color: #e1e9f4; font-size: 21px; margin-bottom: 14px; }
+.band .stats { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.16); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.band .stats div { border-bottom-color: rgba(255, 255, 255, 0.14); }
+.band .stats b { color: #ffffff; }
+.band .stats span { color: #b9c7db; }
+main { padding-top: 36px; }
+main .wrap > h2:first-child { margin-top: 8px; }
+@media (max-width: 760px) {
+  .band { padding: 28px 0 32px; }
+  .masthead.home .band { padding: 34px 0 38px; }
+  .masthead::before { background: rgba(3, 9, 32, 0.8); }
+}
