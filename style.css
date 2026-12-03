@@ -206,7 +206,7 @@ svg.chart .zero { stroke: #b9b5ab; stroke-width: 1.2; }
 
 /* Revisione 3: fascia con sfondo */
 body { border-top: 0; }
-.masthead { position: relative; color: #e8eef7; background: #030b26 url("/hero.jpg") center 62% / cover no-repeat; }
+.masthead { position: relative; color: #e8eef7; background: #030b26 url("/hero.jpg?v=20261203") center 62% / cover no-repeat; }
 .masthead::before { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(3, 9, 32, 0.92) 0%, rgba(3, 9, 32, 0.72) 48%, rgba(3, 9, 32, 0.35) 100%); }
 .masthead > * { position: relative; }
 .masthead .site-header { background: transparent; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
